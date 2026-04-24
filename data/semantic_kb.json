@@ -1,0 +1,4 @@
+{
+  "debug docker": "Khi debug Docker, hãy nhớ dùng 'docker service name' thay vì dùng 'localhost' để các container có thể gọi được nhau.",
+  "langgraph": "LangGraph là một thư viện mạnh mẽ của LangChain, chuyên dùng để xây dựng các AI Agent có trạng thái (stateful) và luồng xử lý phức tạp dưới dạng đồ thị."
+}
