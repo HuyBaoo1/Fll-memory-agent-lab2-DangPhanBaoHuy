@@ -9,4 +9,4 @@ __pycache__/
 *.pyc
 data/profile.json
 
-data/*.json
+#data/*.json
