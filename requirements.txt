@@ -1,0 +1,7 @@
+# Nội dung file requirements.txt
+langgraph
+langchain
+langchain-openai
+python-dotenv
+pydantic
+python-dotenv

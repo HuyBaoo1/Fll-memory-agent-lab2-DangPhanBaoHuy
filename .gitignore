@@ -1,0 +1,12 @@
+.env
+
+venv/
+env/
+.venv/
+Scripts/
+
+__pycache__/
+*.pyc
+data/profile.json
+
+data/*.json
